@@ -14,6 +14,15 @@
 
 </div>
 
+> [!CAUTION]
+> **Major update in progress.**
+>
+> The latest release is 2.2.2, published on 28 October 2026. Nothing has been released since, and this is not an abandoned project: version 3.0 is being prepared.
+>
+> A large-scale rebuild has been underway for about six weeks. Many features and many systems are being touched, reworked or rewritten, and many changes are already in place.
+>
+> This takes time, and the next updates will remain spaced out until the work is complete. Thank you for your patience, and sorry for the inconvenience.
+
 ---
 
 ## What is Coclico for?
