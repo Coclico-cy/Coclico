@@ -14,6 +14,15 @@
 
 </div>
 
+> [!CAUTION]
+> **Grosse mise à jour en cours.**
+>
+> La dernière version publiée est la 2.2.2, le 28 octobre 2026. Depuis, aucune mise à jour n'est parue, et ce n'est pas un abandon : la version 3.0 se prépare.
+>
+> Une refonte de grande ampleur est engagée depuis environ un mois et demi. De nombreuses fonctionnalités et de nombreux systèmes sont touchés, remaniés ou réécrits, et beaucoup de changements ont déjà été intégrés.
+>
+> Cela prend du temps, et les prochaines mises à jour resteront espacées le temps de terminer ce travail. Merci de votre patience, et désolé pour la gêne occasionnée.
+
 ---
 
 ## À quoi ça sert ?
